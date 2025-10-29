@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio Álvaro Antônio</title>
+    <link rel="stylesheet" href="statics/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/typeit@8.7.1/dist/index.umd.js"></script>
+    <!-- Importando TypeIt antes de usar no index.js -->
+    <link rel="shortcut icon" href="statics/img/icon-bald.svg" type="image/x-icon">
+</head>
+
+<style>
+    .slider-container {
+      width: 100%;
+     overflow: hidden ;     
+    }
+
+    .slider-track {
+      display: flex;
+      width: max-content;
+      animation: slide-left 30s linear infinite;
+    }
+
+    .slider-track img {
+      height: 100px;
+      margin: 0 10px;
+      filter: grayscale(100%);
+    }
+
+    @keyframes slide-left {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+  </style>
+
+
+<body>
+    <nav class="nav-bar">
+        <div class="nav-logo">
+            <img src="statics/img/icon-bald.svg" alt="Logo do Portifólio">
+        </div>
+        <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <header id="home" class="hero-section">
+            <div class="hero-content surgir-esquerda evento">
+                <h1>
+                    < Olá, eu sou Álvaro Antônio />
+                </h1>
+                <p>
+                    < Desenvolvedor Full Stack />
+                </p>
+                <h3 id="stack"></h3>
+                <a href="#contato" class="btn">Entre em contato</a>
+            </div>
+            <div class="hero-image surgir-direita">
+                <img src="statics/img/future-technology-intelligence.png" alt="Imagem de Álvaro Antônio">
+            </div>
+        </header>
+
+        <!-- Inicio Sobre mim-->
+        <section id="sobre" class="about-section">
+
+            <div class="about-content surgir-esquerda evento">
+                <h2>
+                    < Sobre Mim />
+                </h2>
+                <p>Durante mais de um ano, atuei na empresa júnior Eagle Soluções Digitais da UFPB, onde desenvolvi
+                    projetos utilizando Django e Spring Boot. Em 2021, me tornei bolsista no AYTY e comecei a trabalhar
+                    na ESIG Software e Consultoria.
+
+                    Na ESIG, venho trabalhando com tecnologias como JSF, Java e PostgreSQL, integrando equipes ágeis e
+                    aplicando metodologias como Scrum e OKRs para alcançar bons resultados. Em julho de 2023, com a
+                    finalização do curso de Ciência da Computação, deixei de ser bolsista da ESIG e fui contratado pela
+                    empresa.
+
+                    Sempre em busca de novos desafios, estou comprometido em expandir minhas habilidades e contribuir
+                    para o desenvolvimento de soluções inovadoras.</p>
+
+            </div>
+            <div class="about-image surgir-direita evento">
+                <img src="https://github.com/Alvaro-Antonio.png" alt="Imagem sobre mim">
+            </div>
+        </section>
+        <!-- Fim Sobre mim-->
+
+        <section id="habilidades" class="skills-section evento surgir-esquerda">
+            <h2>Stack</h2>
+            <div class="slider-container">
+                <div class="slider-track">
+                    <!-- Repita as imagens para dar continuidade -->
+                    <img src="statics/img/stack/debian.svg" alt="">
+                    <img src="statics/img/stack/Flyway_logo.svg" alt="">
+                    <img src="statics/img/stack/git.svg" alt="">
+                    <img src="statics/img/stack/JBoss_logo.svg" alt="">
+                    <img src="statics/img/stack/nestjs.svg" alt="">
+                    <img src="statics/img/stack/spring-boot.svg" alt="">
+                    <img src="statics/img/stack/Eclipse-Luna-Logo.svg" alt="">
+
+                    <!-- Repetição para loop contínuo -->
+                     <img src="statics/img/stack/debian.svg" alt="">
+                    <img src="statics/img/stack/Flyway_logo.svg" alt="">
+                    <img src="statics/img/stack/git.svg" alt="">
+                    <img src="statics/img/stack/JBoss_logo.svg" alt="">
+                    <img src="statics/img/stack/nestjs.svg" alt="">
+                    <img src="statics/img/stack/spring-boot.svg" alt="">
+                    <img src="statics/img/stack/Eclipse-Luna-Logo.svg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- Fim Habilidades-->
+
+
+        <!-- Inicio Timeline-->
+        <section class="timeline-section">
+            <h2>Linha do Tempo: Educação e Carreira</h2>
+            <div class="timeline">
+                <div class="event evento surgir-esquerda">
+                    <div class="content">
+                        <h2>07/2023</h2>
+                        <p>Desenvolvedor na Esig Software e Consultoria</p>
+                    </div>
+                </div>
+                <div class="event evento surgir-direita">
+                    <div class="content">
+                        <h2>07/2017</h2>
+                        <p>Entrada no Projeto Ayty</p>
+                    </div>
+                </div>
+                <div class="event evento surgir-esquerda">
+                    <div class="content">
+                        <h2>07/2017</h2>
+                        <p>Licenciatura em Ciência da Computação</p>
+                    </div>
+                </div>
+
+                <div class="event evento surgir-direita">
+                    <div class="content">
+                        <h2>03/2015</h2>
+                        <p>Técnico em informática para Internet.</p>
+                    </div>
+                </div>
+
+                <div class="event evento surgir-esquerda">
+                    <div class="content">
+                        <h2>2014</h2>
+                        <p>Operador de Computador</p>
+                    </div>
+                </div>
+
+                <div class="event evento surgir-direita">
+                    <div class="content">
+                        <h2>12/2010</h2>
+                        <p>Conclusão do Ensino Médio</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Fim Timeline-->
+        <!-- Inicio Projetos-->
+        <h2>Projetos</h2>
+        <section class="projects-list" id="projetos">
+
+            <div class="project-card evento surgir-direita">
+                <img src="statics/img/mfs/mfs-home.PNG" alt="Projeto 2">
+                <div class="project-info">
+                    <h3>MyFastSurvey</h3>
+                    <p>Descrição do projeto 2.</p>
+                    <a href="#" class="btn">Ver Projeto</a>
+                </div>
+            </div>
+
+            <div class="project-card evento surgir-esquerda">
+                <img src="statics/img/newsbot/tela-grande.jpg" alt="Projeto 2">
+                <div class="project-info">
+                    <h3>NewsBot</h3>
+                    <p>Descrição do projeto 2.</p>
+                    <a href="#" class="btn">Ver Projeto</a>
+                </div>
+            </div>
+
+            <div class="project-card evento surgir-direita">
+                <img src="statics/img/mfs/mfs-home.PNG" alt="Projeto 2">
+                <div class="project-info">
+                    <h3>MyFastSurvey</h3>
+                    <p>Descrição do projeto 2.</p>
+                    <a href="#" class="btn">Ver Projeto</a>
+                </div>
+            </div>
+
+        </section>
+        <!-- Fim Projetos-->
+        <h2>Contatos</h2>
+        <!-- Inicio form contatos -->
+        <section id="contato" class="contact-section">
+            <div class="contact-form">
+                <form action="#" method="POST">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required placeholder="Seu nome">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Seu email">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" required>Seus serviços</textarea>
+                    <button type="submit" class="btn">Enviar</button>
+                </form>
+            </div>
+            <div class="socials">
+                <i> <img src="statics/img/icons/gmail-icon-free-png.webp" alt="Gmail">alvaroantoniosbu@gmail.com</i>
+                <a href="" target="_blank"><img src="statics/img/icons/logotipo-do-github.png"
+                        alt="GitHub">/Alvaro-Antonio</a>
+                <a href="" target="_blank"><img src="statics/img/icons/linkedin.png" alt="LinkedIn">alvaro_rds</a>
+                <a href="" target="_blank"><img src="statics/img/icons/whatsapp.png" alt="WhatsApp">(81) 99131-2139</a>
+                <a href="" target="_blank"><img src="statics/img/icons/Instagram_icon.png" alt="Instagram">@hak4sh1n</a>
+            </div>
+
+        </section>
+        <!-- Fim form contatos -->
+    </div>
+
+
+    <footer class="footer">
+        Copyright &copy; 2025 Álvaro Antônio. Todos os direitos reservados.
+    </footer>
+
+    <script src="statics/index.js"></script>
+    <script>
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('aparecer');
+                    observer.unobserve(entry.target); // aparece só uma vez
+                }
+            });
+        }, {
+            threshold: 0.4 // aparece só quando está visivelmente no meio da tela
+        });
+
+        document.querySelectorAll('.surgir-esquerda, .surgir-direita').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+
+</body>
+
+</html>

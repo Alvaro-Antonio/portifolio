@@ -1,0 +1,377 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.nav-bar {
+    background: url('img/clean-gray-paper.png');
+    background-color: #2825e4;
+    color: white;
+    padding: 7px;
+    margin: 0px;
+    display: flex;
+    position: fixed;
+    width: 100%; 
+    top: 0;
+    z-index: 1000; /* Garante que a barra de navegação fique acima de outros elementos */
+}
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.nav-list {
+    list-style: none;
+    align-items:right; /* Alinha os itens à direita */
+    justify-content: right; /* Alinha os itens à direita */
+    display: flex; /* coloca os itens lado a lado; */
+    gap: 10px; /* Espaçamento entre os itens da lista */
+
+}
+
+.nav-logo {
+    margin-right: auto; /* empurra os itens para a direita */
+}
+.nav-logo img {
+    height: 40px; /* ajuste a altura da imagem conforme necessário */
+}
+
+.container {
+    margin-top: 60px; /* Adiciona espaço para a barra de navegação fixa */
+    padding: 20px;
+    margin: 60px;
+    align-items: center;
+    justify-content: center; /* Alinha os itens ao centro */
+
+}
+
+
+.hero-section {
+    color: rgb(0, 0, 0);    
+    text-align: center;
+    display: flex; 
+    justify-content: center;
+    align-items: center; /* Alinha verticalmente */
+    flex-direction: row; /* Alinha os itens em coluna */
+    gap: 0px; /* Espaçamento entre os itens */
+    flex-wrap: wrap; /* Isso permite quebra de linha em telas menores */
+    margin-top: 20PX;;
+
+}
+.hero-image {
+    max-width: 35%;
+    height: auto;
+    margin: 0 auto;
+    min-width: 300px; /* Largura mínima para a imagem */
+    display: flex; /* Alinha a imagem ao centro */
+    justify-content: center; /* Alinha a imagem ao centro */
+    
+
+}
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+#stack {
+    padding: 10px;
+    white-space: nowrap;
+    font-weight: 600;
+    color: #2825e4;
+    
+}
+
+.contact-section {
+    text-align: center;
+    margin-top: 20px; /* Adiciona espaço para a barra de navegação fixa */
+    max-width: 100%;
+    min-width: 250px;
+    display: flex; /* Coloca os itens lado a lado */
+    flex-wrap: wrap; /* Isso permite quebra de linha em telas menores */
+    justify-content: center; /* Alinha os itens ao centro */
+
+}
+.contact-section div{
+    width: 45%;
+    display: flex; /* Coloca os itens lado a lado */
+    gap: 10px; /* Espaçamento entre os itens da lista */
+    flex-wrap: wrap; /* Isso permite quebra de linha em telas menores */
+    justify-content: left; /* Alinha os itens ao centro */
+}
+h2 {
+   color: #2825e4;
+   width: 100%;
+   text-align: center;
+   justify-content: center; /* Alinha os itens ao centro */
+}
+
+
+.contact-form {
+    /* max-width: 400px; */
+    flex-direction: row;
+    align-items: left;
+    display: flex; /* Coloca os itens lado a lado */
+    gap: 10px; /* Espaçamento entre os campos do formulário */
+    min-width: 200px;
+    align-content: flex-start;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    min-width: 200px;
+}
+
+.contact-section button {
+    background-color: #2825e4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 0.7em;
+    cursor: pointer;
+    font-size: 1em;
+    width: 50%;
+    min-width: 200px;
+}
+
+.socials {
+    min-width: 200px;
+    margin-top: 30px;;
+    width: 100%;
+    text-align: center;
+    justify-items: center; /* Alinha os itens ao centro */
+    justify-content: center; /* Alinha os itens ao centro */
+    align-items: flex-start;
+    flex-direction: column; /* Alinha os itens em coluna */
+    gap: 20px; /* Espaçamento entre os itens */
+    flex-wrap: wrap; /* Isso permite quebra de linha em telas menores */
+    display: flex; /* Necessário para alinhar verticalmente */
+}
+
+.socials img {
+    width: 20px; /* Ajuste o tamanho do ícone conforme necessário */
+    height: auto;
+    margin: 0 auto;
+    justify-content: center; /* Alinha os itens ao centr*/
+    justify-items: center; /* Alinha os itens ao centro */
+    justify-content: center; /* Alinha os itens ao centro */
+    align-items: center; /* Alinha verticalmente */
+}
+
+.footer {
+    margin-top: 40px;
+    background-color: #343633;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+    bottom: 0;
+    width: 100%;
+    position: relative;
+    box-sizing: border-box; /* Ensure padding and border are included in width */
+}
+.about-section {
+    color: rgb(0, 0, 0);
+    text-align: justify;
+    display: flex; 
+    width: 100%;
+    justify-content: center;
+    align-items: center; /* Alinha verticalmente */
+    flex-direction: row; /* Alinha os itens em coluna */
+    gap: 10px; /* Espaçamento entre os itens */
+    flex-wrap: wrap; /* Isso permite quebra de linha em telas menores */
+}
+
+.about-content {
+    max-width: 100%;
+    width: 45%;
+    margin: 0 auto;
+    flex-direction: column; /* Alinha os itens em coluna */
+    min-width: 400px; /* Largura mínima para a imagem */
+    
+    justify-content: center; /* Alinha a imagem ao centro */
+}
+
+
+.about-image {
+    max-width: 35%;
+    height: auto;
+    margin: 0 auto;
+    min-width: 300px; /* Largura mínima para a imagem */
+    display: flex; /* Alinha a imagem ao centro */
+    justify-content: center; /* Alinha a imagem ao centro */
+    
+
+}
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.projects-list {
+    list-style: none;
+    flex-direction: row;
+    width: 100%;    
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    display: flex; /* Coloca os itens lado a lado */
+    gap: 10px; /* Espaçamento entre os itens da lista */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha se necessário */
+}
+
+.project-card {
+    width: 20%;
+    min-width: 250px; /* Largura mínima para o cartão */
+    background-color: #f4f4f4;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin-bottom: 25px;
+    align-items: center;
+    justify-content: center; /* Alinha os itens ao centro */
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.project-card img {
+    max-width: 100%;
+    height: auto;
+    min-width: 200px; /* Largura mínima para a imagem */
+    margin-bottom: 10px;
+    border-radius: 10px;
+    
+}
+
+.project-card img:hover {
+    transform: scale(1.05); /* Aumenta a imagem ao passar o mouse */
+    transition: transform 0.2s; /* Transição suave */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */    
+}
+
+div.project-info {
+    text-align: center;
+    padding: 10px 20px;
+
+  }
+
+  
+.timeline {
+    position: relative;
+    margin: 40px auto;
+    padding: 10px 0;
+    width: 90%;
+    max-width: 600px;
+    z-index: -1;
+  }
+  
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #333;
+    transform: translateX(-50%);
+  }
+  
+  .event {
+    position: relative;
+    width: 50%;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .event > div > p, .event div > h2{
+    color : white;
+    text-align: center;
+  }
+  
+  .event:nth-child(odd) {
+    left: 0;
+  }
+  
+  .event:nth-child(even) {
+    left: 50%;
+  }
+  
+  .event .content {
+    padding: 10px;
+    border-radius: 8px;
+    background: url('img/asfalt-light.png');
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color:rgb(55, 43, 218);
+  }
+  
+  .event .content h2 {
+    margin-top: 0;
+  }
+  
+  .event::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    width: 13px;
+    height: 13px;
+    background: #333;
+    border-radius: 50%;
+    z-index: 1;
+  }
+  
+  .event:nth-child(odd)::before {
+    right: -7px;
+  }
+  
+  .event:nth-child(even)::before {
+    left: -7px;
+  }
+  
+  .evento {
+    opacity: 0;
+    transform: translateX(0);
+    transition: all 1.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+    visibility: hidden; /* <- impede que apareça mesmo parcialmente */
+  }
+  
+  .surgir-esquerda {
+    transform: translateX(-100px);
+  }
+  
+  .surgir-direita {
+    transform: translateX(100px);
+  }
+  
+  .aparecer {
+    opacity: 1;
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+@media screen and (max-width: 800px) {
+   
+   
+    .hero-image {
+        max-width: 100%;
+    }
+    .about-content {
+        width: 100%;
+        margin:4% auto; /* Centraliza o conteúdo */
+        display: flex;
+    }
+    
+}

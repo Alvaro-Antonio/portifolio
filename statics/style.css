@@ -145,29 +145,6 @@ h2 {
     min-width: 200px;
 }
 
-.socials {
-    min-width: 200px;
-    margin-top: 30px;;
-    width: 100%;
-    text-align: center;
-    justify-items: center; /* Alinha os itens ao centro */
-    justify-content: center; /* Alinha os itens ao centro */
-    align-items: flex-start;
-    flex-direction: column; /* Alinha os itens em coluna */
-    gap: 20px; /* Espaçamento entre os itens */
-    flex-wrap: wrap; /* Isso permite quebra de linha em telas menores */
-    display: flex; /* Necessário para alinhar verticalmente */
-}
-
-.socials img {
-    width: 20px; /* Ajuste o tamanho do ícone conforme necessário */
-    height: auto;
-    margin: 0 auto;
-    justify-content: center; /* Alinha os itens ao centr*/
-    justify-items: center; /* Alinha os itens ao centro */
-    justify-content: center; /* Alinha os itens ao centro */
-    align-items: center; /* Alinha verticalmente */
-}
 
 .footer {
     margin-top: 40px;
@@ -361,6 +338,75 @@ div.project-info {
     transform: translateX(0);
     visibility: visible;
   }
+
+  .socials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+}
+
+.social-item img {
+    width: 24px;
+    height: 24px;
+}
+
+.social-item a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button.btn-project{
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Espaço entre o ícone e o texto */
+    background-color: #007BFF; /* Cor de fundo */
+    color: #fff; /* Cor do texto */
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    margin-top: 5px;
+   justify-items: center;
+}
+
+button.btn-project img {
+    max-width: 20px;
+    min-width: 20px;
+}
+.datails-project{
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #1428d4;
+    text-align: center;
+    align-items: flex-start;
+    gap: 8px;
+}
+.datails-project:hover{
+    cursor: pointer;
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+    .socials {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .social-item {
+        font-size: 1.2rem;
+    }
+}
 
 @media screen and (max-width: 800px) {
    

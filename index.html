@@ -53,8 +53,21 @@
             <li><a href="#contato">Contato</a></li>
         </ul>
     </nav>
+    
 
     <div class="container">
+        <div>
+            <div>
+                <br>
+                <h1 style="font-size: 10px; text-align: center !important; color: rgb(65, 119, 152);">
+                    Ambiente em constante atualização. Bem-vindo ao meu portfólio!
+                </h1>              
+            </div>
+            <div style="width: 100px;" class="hero-image surgir-direita">
+                <img src="statics/img/vecteezy_the-web-developer-team-is-building.jpg" alt="Imagem de Álvaro Antônio">
+            </div>
+        </div>
+        <hr>
         <header id="home" class="hero-section">
             <div class="hero-content surgir-esquerda evento">
                 <h1>
@@ -78,17 +91,14 @@
                 <h2>
                     < Sobre Mim />
                 </h2>
-                <p>Durante mais de um ano, atuei na empresa júnior Eagle Soluções Digitais da UFPB, onde desenvolvi
-                    projetos utilizando Django e Spring Boot. Em 2021, me tornei bolsista no AYTY e comecei a trabalhar
-                    na ESIG Software e Consultoria.
-
-                    Na ESIG, venho trabalhando com tecnologias como JSF, Java e PostgreSQL, integrando equipes ágeis e
-                    aplicando metodologias como Scrum e OKRs para alcançar bons resultados. Em julho de 2023, com a
-                    finalização do curso de Ciência da Computação, deixei de ser bolsista da ESIG e fui contratado pela
-                    empresa.
-
-                    Sempre em busca de novos desafios, estou comprometido em expandir minhas habilidades e contribuir
-                    para o desenvolvimento de soluções inovadoras.</p>
+                <p>Atuei na empresa júnior Eagle Soluções Digitais na UFPB por mais de 1 ano, trabalhando principalmente com
+                    Django e Spring Boot. A partir de 2021, tornei-me bolsista no AYTY, atuando na ESIG Software e Consultoria.
+                    Após o período como bolsista, fui contratado pela própria ESIG, onde trabalhei com JSF, Java e Postgres em
+                    equipes ágeis utilizando metodologias como Scrum e OKRs.
+                    Atualmente, trabalho na GlobalHitss como Analista de Sistemas, atuando em um time ágil no desenvolvimento
+                    de novas features utilizando o framework Flask, criação de telas com JavaScript e tecnologias relacionadas,
+                    além da construção de testes unitários e verificação de código com SonarQube e Checkmarx. Sigo sempre em
+                    busca de novos desafios.</p>
 
             </div>
             <div class="about-image surgir-direita evento">
@@ -129,6 +139,12 @@
         <section class="timeline-section">
             <h2>Linha do Tempo: Educação e Carreira</h2>
             <div class="timeline">
+                <div class="event evento surgir-direita">
+                    <div class="content">
+                        <h2>06/2025</h2>
+                        <p>Analista Desenvolvedor na Global Hitss</p>
+                    </div>
+                </div>
                 <div class="event evento surgir-esquerda">
                     <div class="content">
                         <h2>07/2023</h2>
@@ -179,17 +195,17 @@
                 <img src="statics/img/mfs/mfs-home.PNG" alt="Projeto 2">
                 <div class="project-info">
                     <h3>MyFastSurvey</h3>
-                    <p>Descrição do projeto 2.</p>                  
+                    <p>Plataforma usada para criação de pesquisas com formulários.</p>                  
                    
                     <details class="datails-project">
                     <!-- exemplo de botão interno que fecha -->
-                    <summary> Ver mais</summary>
+                    <summary> Ver mais</summary>           
+                        
+                        <a target="_blank" href="https://myfastsurvey.com.br/"> 
                         <button class="btn-project">
                             <img src="statics/img/icons/logotipo-do-github.png" alt="GitHub">
-                            Ver Repositótio</button>
-                        <button  class="btn-project" type="button" alt="site">
-                            <a _blank href="https://myfastsurvey.com.br/"> Ver Sistema</a>                        
-                           </button>
+                            Ver Repositótio
+                        </button></a>                    
                     </details>
                 </div>
             </div>
@@ -198,22 +214,37 @@
                 <img src="statics/img/newsbot/tela-grande.jpg" alt="Projeto 2">
                 <div class="project-info">
                     <h3>NewsBot</h3>
-                    <p>Descrição do projeto 2.</p>
-                    <a href="#" class="btn">Ver Projeto</a>
+                    <p>Script em python que realiza a coleta de notícias sobre tecnologia da plataforma G1.</p>
+                    <a href="https://github.com/Alvaro-Antonio/botNoticias" target="_blank" class="btn">Ver Projeto</a>
                 </div>
             </div>
 
             <div class="project-card evento surgir-direita">
-                <img src="statics/img/mfs/mfs-home.PNG" alt="Projeto 2">
+                <img src="statics/img/protuct-store/dashboard.png" alt="Imagem do projeto de invetário de produtos">
                 <div class="project-info">
-                    <h3>MyFastSurvey</h3>
-                    <p>Descrição do projeto 2.</p>
-                    <a href="#" class="btn">Ver Projeto</a>
+                    <h3>Product Store</h3>
+                    <p>Plataforma de inventário de produtos, usando Nestjs e Angular.</p>
+                      <details class="datails-project">
+                        <summary> Ver Repositótios</summary>
+                        <a href="https://github.com/Alvaro-Antonio/product-invetory-front" target="_blank" class="btn">Ver Frontend</a><br>
+                        <a href="https://github.com/Alvaro-Antonio/product-invetory-project" target="_blank" class="btn">Ver Backend</a>
+                      </details>
+                    
                 </div>
             </div>
 
         </section>
         <!-- Fim Projetos-->
+
+        <section id="curriculo" class="resume-section">
+            <h2>Currículo</h2>
+            <div class="resume-download">
+                <a href="statics/Currículo clean atualizado - 16-11-2025.pdf" target="_blank" class="btn">
+                    <img src="statics/img/icons/image.png" alt="PDF Icon">
+                    Realize o Download do Currículo Completo
+                </a>
+            </div>
+        </section>
       
         <!-- Inicio form contatos -->
         <section id="contato" class="contact-section">
@@ -247,7 +278,7 @@
 
 
     <footer class="footer">
-        Copyright &copy; 2025 Álvaro Antônio. Todos os direitos reservados.
+        Copyright &copy; 2026 Álvaro Antônio. Todos os direitos reservados.
     </footer>
 
     <script src="statics/index.js"></script>

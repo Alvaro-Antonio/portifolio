@@ -8,6 +8,17 @@ body {
     height: 100%;
 }
 
+a{
+    text-decoration: none;
+    color: inherit;
+}
+a:hover{
+    color: #5555ff; 
+}
+hr{
+    border: 0.5px dashed #2825e4;
+}
+
 .nav-bar {
     background: url('img/clean-gray-paper.png');
     background-color: #2825e4;
@@ -394,6 +405,41 @@ button.btn-project img {
 }
 .datails-project:hover{
     cursor: pointer;
+}
+
+.resume-section {
+    
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.resume-download {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.resume-download a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.resume-download a:hover {
+    background-color: #0056b3;
+}
+
+.resume-download img {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
 }
 
 /* Responsividade */

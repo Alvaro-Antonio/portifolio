@@ -4,48 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio Álvaro Antônio</title>
+    <title>Portfólio Álvaro Antônio</title>
     <link rel="stylesheet" href="statics/style.css">
     <script src="https://cdn.jsdelivr.net/npm/typeit@8.7.1/dist/index.umd.js"></script>
-    <!-- Importando TypeIt antes de usar no index.js -->
     <link rel="shortcut icon" href="statics/img/icon-bald.svg" type="image/x-icon">
 </head>
-
-<style>
-    .slider-container {
-      width: 100%;
-     overflow: hidden ;     
-    }
-
-    .slider-track {
-      display: flex;
-      width: max-content;
-      animation: slide-left 30s linear infinite;
-    }
-
-    .slider-track img {
-      height: 100px;
-      margin: 0 10px;
-      filter: grayscale(100%);
-    }
-
-    @keyframes slide-left {
-      0% {
-        transform: translateX(0);
-      }
-      100% {
-        transform: translateX(-50%);
-      }
-    }
-  </style>
-
 
 <body>
     <nav class="nav-bar">
         <div class="nav-logo">
-            <img src="statics/img/icon-bald.svg" alt="Logo do Portifólio">
+            <img src="statics/img/icon-bald.svg" alt="Logo do Portfólio">
         </div>
-        <ul class="nav-list">
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+            <span class="hamburger"></span>
+        </button>
+        <ul class="nav-list" id="navList">
             <li><a href="#home">Home</a></li>
             <li><a href="#sobre">Sobre</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
@@ -53,102 +26,100 @@
             <li><a href="#contato">Contato</a></li>
         </ul>
     </nav>
-    
 
     <div class="container">
-        <div>
-            <div>
-                <br>
-                <h1 style="font-size: 10px; text-align: center !important; color: rgb(65, 119, 152);">
-                    Ambiente em constante atualização. Bem-vindo ao meu portfólio!
-                </h1>              
-            </div>
-            <div style="width: 100px;" class="hero-image surgir-direita">
-                <img src="statics/img/vecteezy_the-web-developer-team-is-building.jpg" alt="Imagem de Álvaro Antônio">
+        <div class="status-banner-container">
+            <div class="status-banner">
+                <span class="status-dot"></span>
+                Ambiente em constante atualização. Bem-vindo ao meu portfólio!
             </div>
         </div>
-        <hr>
+
         <header id="home" class="hero-section">
             <div class="hero-content surgir-esquerda evento">
-                <h1>
-                    < Olá, eu sou Álvaro Antônio />
+                <h1 class="hero-title">
+                    <span class="code-tag">&lt;</span> Olá, eu sou Álvaro Antônio <span class="code-tag">/&gt;</span>
                 </h1>
-                <p>
-                    < Desenvolvedor Full Stack />
+                <p class="hero-subtitle">
+                    <span class="code-tag">&lt;</span> Desenvolvedor Full Stack <span class="code-tag">/&gt;</span>
                 </p>
-                <h3 id="stack"></h3>
+                <div class="stack-wrapper">
+                    <h3 id="stack"></h3>
+                </div>
                 <a href="#contato" class="btn">Entre em contato</a>
             </div>
             <div class="hero-image surgir-direita">
-                <img src="statics/img/future-technology-intelligence.png" alt="Imagem de Álvaro Antônio">
+                <img src="statics/img/future-technology-intelligence.png" alt="Ilustração de Tecnologia e Inteligência">
             </div>
         </header>
 
+        <hr class="section-divider">
+
         <!-- Inicio Sobre mim-->
         <section id="sobre" class="about-section">
-
             <div class="about-content surgir-esquerda evento">
-                <h2>
-                    < Sobre Mim />
-                </h2>
+                <h2><span class="code-tag">&lt;</span> Sobre Mim <span class="code-tag">/&gt;</span></h2>
                 <p>Atuei na empresa júnior Eagle Soluções Digitais na UFPB por mais de 1 ano, trabalhando principalmente com
                     Django e Spring Boot. A partir de 2021, tornei-me bolsista no AYTY, atuando na ESIG Software e Consultoria.
                     Após o período como bolsista, fui contratado pela própria ESIG, onde trabalhei com JSF, Java e Postgres em
-                    equipes ágeis utilizando metodologias como Scrum e OKRs.
-                    Atualmente, trabalho na GlobalHitss como Analista de Sistemas, atuando em um time ágil no desenvolvimento
+                    equipes ágeis utilizando metodologias como Scrum e OKRs.</p>
+                <p>Atualmente, trabalho na GlobalHitss como Analista de Sistemas, atuando em um time ágil no desenvolvimento
                     de novas features utilizando o framework Flask, criação de telas com JavaScript e tecnologias relacionadas,
                     além da construção de testes unitários e verificação de código com SonarQube e Checkmarx. Sigo sempre em
                     busca de novos desafios.</p>
-
             </div>
             <div class="about-image surgir-direita evento">
-                <img src="https://github.com/Alvaro-Antonio.png" alt="Imagem sobre mim">
+                <img src="https://github.com/Alvaro-Antonio.png" alt="Foto de perfil de Álvaro Antônio">
             </div>
         </section>
         <!-- Fim Sobre mim-->
 
+        <hr class="section-divider">
+
+        <!-- Inicio Habilidades-->
         <section id="habilidades" class="skills-section evento surgir-esquerda">
-            <h2>Stack</h2>
+            <h2><span class="code-tag">&lt;</span> Stack &amp; Ferramentas <span class="code-tag">/&gt;</span></h2>
             <div class="slider-container">
                 <div class="slider-track">
-                    <!-- Repita as imagens para dar continuidade -->
-                    <img src="statics/img/stack/debian.svg" alt="">
-                    <img src="statics/img/stack/Flyway_logo.svg" alt="">
-                    <img src="statics/img/stack/git.svg" alt="">
-                    <img src="statics/img/stack/JBoss_logo.svg" alt="">
-                    <img src="statics/img/stack/nestjs.svg" alt="">
-                    <img src="statics/img/stack/spring-boot.svg" alt="">
-                    <img src="statics/img/stack/Eclipse-Luna-Logo.svg" alt="">
+                    <img src="statics/img/stack/debian.svg" alt="Debian">
+                    <img src="statics/img/stack/Flyway_logo.svg" alt="Flyway">
+                    <img src="statics/img/stack/git.svg" alt="Git">
+                    <img src="statics/img/stack/JBoss_logo.svg" alt="JBoss">
+                    <img src="statics/img/stack/nestjs.svg" alt="NestJS">
+                    <img src="statics/img/stack/spring-boot.svg" alt="Spring Boot">
+                    <img src="statics/img/stack/outsystems.svg" alt="OutSystems">
+                    <img src="statics/img/stack/Eclipse-Luna-Logo.svg" alt="Eclipse">
 
                     <!-- Repetição para loop contínuo -->
-                     <img src="statics/img/stack/debian.svg" alt="">
-                    <img src="statics/img/stack/Flyway_logo.svg" alt="">
-                    <img src="statics/img/stack/git.svg" alt="">
-                    <img src="statics/img/stack/JBoss_logo.svg" alt="">
-                    <img src="statics/img/stack/nestjs.svg" alt="">
-                    <img src="statics/img/stack/spring-boot.svg" alt="">
-                    <img src="statics/img/stack/Eclipse-Luna-Logo.svg" alt="">
+                    <img src="statics/img/stack/debian.svg" alt="Debian">
+                    <img src="statics/img/stack/Flyway_logo.svg" alt="Flyway">
+                    <img src="statics/img/stack/git.svg" alt="Git">
+                    <img src="statics/img/stack/JBoss_logo.svg" alt="JBoss">
+                    <img src="statics/img/stack/nestjs.svg" alt="NestJS">
+                    <img src="statics/img/stack/spring-boot.svg" alt="Spring Boot">
+                    <img src="statics/img/stack/outsystems.svg" alt="OutSystems">
+                    <img src="statics/img/stack/Eclipse-Luna-Logo.svg" alt="Eclipse">
                 </div>
             </div>
         </section>
-
         <!-- Fim Habilidades-->
 
+        <hr class="section-divider">
 
         <!-- Inicio Timeline-->
         <section class="timeline-section">
-            <h2>Linha do Tempo: Educação e Carreira</h2>
+            <h2><span class="code-tag">&lt; </span>Linha do Tempo: Educação e Carreira<span class="code-tag"> /&gt;</span></h2>
             <div class="timeline">
                 <div class="event evento surgir-direita">
                     <div class="content">
                         <h2>06/2025</h2>
-                        <p>Analista Desenvolvedor na Global Hitss</p>
+                        <p>Analista Desenvolvedor na GlobalHitss</p>
                     </div>
                 </div>
                 <div class="event evento surgir-esquerda">
                     <div class="content">
                         <h2>07/2023</h2>
-                        <p>Desenvolvedor na Esig Software e Consultoria</p>
+                        <p>Desenvolvedor na ESIG Software e Consultoria</p>
                     </div>
                 </div>
                 <div class="event evento surgir-direita">
@@ -163,21 +134,18 @@
                         <p>Licenciatura em Ciência da Computação</p>
                     </div>
                 </div>
-
                 <div class="event evento surgir-direita">
                     <div class="content">
                         <h2>03/2015</h2>
-                        <p>Técnico em informática para Internet.</p>
+                        <p>Técnico em Informática para Internet</p>
                     </div>
                 </div>
-
                 <div class="event evento surgir-esquerda">
                     <div class="content">
                         <h2>2014</h2>
                         <p>Operador de Computador</p>
                     </div>
                 </div>
-
                 <div class="event evento surgir-direita">
                     <div class="content">
                         <h2>12/2010</h2>
@@ -187,95 +155,181 @@
             </div>
         </section>
         <!-- Fim Timeline-->
+
+        <hr class="section-divider">
+
         <!-- Inicio Projetos-->
-        <h2>Projetos</h2>
-        <section class="projects-list" id="projetos">
+        <section class="projects-section" id="projetos">
+            <h2><span class="code-tag">&lt; </span> Projetos<span class="code-tag"> /&gt; </span></h2>
+            <div class="projects-list">
+                <div class="project-card evento surgir-direita">
+                    <img src="statics/img/mfs/mfs-home.PNG" alt="Interface do MyFastSurvey">
+                    <div class="project-info">
+                        <h3>MyFastSurvey</h3>
+                        <div class="card-stack-icons">
+                            <span class="card-stack-icon" title="Spring Boot"><img src="statics/img/stack/spring-boot.svg" alt="Spring Boot"></span>
+                            <span class="card-stack-icon" title="Flyway"><img src="statics/img/stack/Flyway_logo.svg" alt="Flyway"></span>
+                            <span class="card-stack-icon" title="Angular"><img src="statics/img/stack/angular.svg" alt="Angular"></span>
+                            <span class="card-stack-icon" title="JUnit"><img src="statics/img/stack/junit.svg" alt="JUnit"></span>
+                            <span class="card-stack-icon" title="PostgreSQL"><img src="statics/img/stack/postgresql.svg" alt="PostgreSQL"></span>
+                        </div>
+                        <p>Plataforma usada para criação de pesquisas com formulários.</p>                  
+                        <div class="project-actions">
+                            <a href="https://myfastsurvey.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn-site btn-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                                Website
+                            </a>
+                            <button class="btn btn-secondary btn-sm btn-modal-trigger" data-project="mfs">
+                                Mais Detalhes
+                            </button>
+                        </div>
+                    </div>
+                </div>
 
-            <div class="project-card evento surgir-direita">
-                <img src="statics/img/mfs/mfs-home.PNG" alt="Projeto 2">
-                <div class="project-info">
-                    <h3>MyFastSurvey</h3>
-                    <p>Plataforma usada para criação de pesquisas com formulários.</p>                  
-                   
-                    <details class="datails-project">
-                    <!-- exemplo de botão interno que fecha -->
-                    <summary> Ver mais</summary>           
-                        
-                        <a target="_blank" href="https://myfastsurvey.com.br/"> 
-                        <button class="btn-project">
-                            <img src="statics/img/icons/logotipo-do-github.png" alt="GitHub">
-                            Ver Repositótio
-                        </button></a>                    
-                    </details>
+                <div class="project-card evento surgir-esquerda">
+                    <img src="statics/img/minha-prefeitura.jpg" alt="Painel Administrativo Minha Prefeitura">
+                    <div class="project-info">
+                        <h3>Minha Prefeitura</h3>
+                        <div class="card-stack-icons">
+                            <span class="card-stack-icon" title="Angular"><img src="statics/img/stack/angular.svg" alt="Angular"></span>
+                            <span class="card-stack-icon" title="Spring Boot"><img src="statics/img/stack/spring-boot.svg" alt="Spring Boot"></span>
+                            <span class="card-stack-icon" title="PostgreSQL"><img src="statics/img/stack/postgresql.svg" alt="PostgreSQL"></span>
+                            <span class="card-stack-icon" title="Flyway"><img src="statics/img/stack/Flyway_logo.svg" alt="Flyway"></span>
+                            <span class="card-stack-icon" title="Flutter"><img src="statics/img/stack/flutter.svg" alt="Flutter"></span>
+                            <span class="card-stack-icon" title="Docker"><img src="statics/img/stack/docker.svg" alt="Docker"></span>
+                        </div>
+                        <p>Acompanhe solicitações de zeladoria urbana em tempo real, consulte métricas públicas e o gráfico anual de chamados, participando ativamente da transformação da nossa cidade pelo aplicativo oficial.</p>                  
+                        <div class="project-actions">
+                            <a href="http://168.138.134.209/" target="_blank" rel="noopener noreferrer" class="btn btn-site btn-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                                Website
+                            </a>
+                            <button class="btn btn-secondary btn-sm btn-modal-trigger" data-project="prefeitura">
+                                Mais Detalhes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card evento surgir-direita">
+                    <img src="statics/img/newsbot/tela-grande.jpg" alt="Interface do NewsBot">
+                    <div class="project-info">
+                        <h3>NewsBot</h3>
+                        <div class="card-stack-icons">
+                            <span class="card-stack-icon" title="Python"><img src="statics/img/stack/python.svg" alt="Python"></span>
+                            <span class="card-stack-icon" title="Git"><img src="statics/img/stack/git.svg" alt="Git"></span>
+                        </div>
+                        <p>Manter as pessoas envolvidas no chat atualizadas sobre assuntos de tecnologia extraídos do G1.</p>
+                        <div class="project-actions">
+                            <a href="https://github.com/Alvaro-Antonio/botNoticias" target="_blank" rel="noopener noreferrer" class="btn btn-github btn-sm">
+                                <img src="statics/img/icons/logotipo-do-github.png" alt="GitHub">
+                                Repositório
+                            </a>
+                            <button class="btn btn-secondary btn-sm btn-modal-trigger" data-project="newsbot">
+                                Mais Detalhes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card evento surgir-esquerda">
+                    <img src="statics/img/protuct-store/dashboard.png" alt="Dashboard do Product Store">
+                    <div class="project-info">
+                        <h3>Product Store</h3>
+                        <div class="card-stack-icons">
+                            <span class="card-stack-icon" title="NestJS"><img src="statics/img/stack/nestjs.svg" alt="NestJS"></span>
+                            <span class="card-stack-icon" title="Angular"><img src="statics/img/stack/angular.svg" alt="Angular"></span>
+                            <span class="card-stack-icon" title="TypeScript"><img src="statics/img/stack/typescript.svg" alt="TypeScript"></span>
+                            <span class="card-stack-icon" title="PostgreSQL"><img src="statics/img/stack/postgresql.svg" alt="PostgreSQL"></span>
+                            <span class="card-stack-icon" title="Docker"><img src="statics/img/stack/docker.svg" alt="Docker"></span>
+                        </div>
+                        <p>Plataforma de inventário de produtos, usando NestJS e Angular.</p>
+                        <div class="project-actions">
+                            <button class="btn btn-secondary btn-sm btn-modal-trigger" data-project="productstore">
+                                Mais Detalhes
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
-
-            <div class="project-card evento surgir-esquerda">
-                <img src="statics/img/newsbot/tela-grande.jpg" alt="Projeto 2">
-                <div class="project-info">
-                    <h3>NewsBot</h3>
-                    <p>Script em python que realiza a coleta de notícias sobre tecnologia da plataforma G1.</p>
-                    <a href="https://github.com/Alvaro-Antonio/botNoticias" target="_blank" class="btn">Ver Projeto</a>
-                </div>
-            </div>
-
-            <div class="project-card evento surgir-direita">
-                <img src="statics/img/protuct-store/dashboard.png" alt="Imagem do projeto de invetário de produtos">
-                <div class="project-info">
-                    <h3>Product Store</h3>
-                    <p>Plataforma de inventário de produtos, usando Nestjs e Angular.</p>
-                      <details class="datails-project">
-                        <summary> Ver Repositótios</summary>
-                        <a href="https://github.com/Alvaro-Antonio/product-invetory-front" target="_blank" class="btn">Ver Frontend</a><br>
-                        <a href="https://github.com/Alvaro-Antonio/product-invetory-project" target="_blank" class="btn">Ver Backend</a>
-                      </details>
-                    
-                </div>
-            </div>
-
         </section>
         <!-- Fim Projetos-->
+
+        <hr class="section-divider">
 
         <section id="curriculo" class="resume-section">
             <h2>Currículo</h2>
             <div class="resume-download">
-                <a href="statics/Currículo clean atualizado - 16-11-2025.pdf" target="_blank" class="btn">
-                    <img src="statics/img/icons/image.png" alt="PDF Icon">
-                    Realize o Download do Currículo Completo
+                <a href="statics/Currículo clean atualizado - 16-11-2025.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-download">
+                    <img src="statics/img/icons/image.png" alt="Ícone de PDF">
+                    Baixar Currículo Completo (PDF)
                 </a>
             </div>
         </section>
       
-        <!-- Inicio form contatos -->
+        <hr class="section-divider">
+
+        <!-- Inicio Contatos -->
         <section id="contato" class="contact-section">
-    <h2>Contatos</h2>
-    <div class="socials">
-        <div class="social-item">
-            <img src="statics/img/icons/gmail-icon-free-png.webp" alt="Gmail">
-            <span>alvaroantoniosbu@gmail.com</span>
-        </div>
-        <div class="social-item">
-            <a href="https://github.com/Alvaro-Antonio" target="_blank">
-                <img src="statics/img/icons/logotipo-do-github.png" alt="GitHub">
-                <span>/Alvaro-Antonio</span>
-            </a>
-        </div>
-        <div class="social-item">
-            <a href="https://linkedin.com/in/alvarords" target="_blank">
-                <img src="statics/img/icons/linkedin.png" alt="LinkedIn">
-                <span>alvaro_rds</span>
-            </a>
-        </div>
-        <div class="social-item">
-            <a href="https://wa.me/+55819913122123" target="_blank">
-                <img src="statics/img/icons/whatsapp.png" alt="WhatsApp">
-                <span>(81) 99131-2139</span>
-            </a>
-        </div>
-    </div>
-        <!-- Fim form contatos -->
+            <h2>Contatos</h2>
+            <div class="socials">
+                <div class="social-item">
+                    <img src="statics/img/icons/gmail-icon-free-png.webp" alt="Gmail">
+                    <span>alvaroantoniosbu@gmail.com</span>
+                </div>
+                <div class="social-item">
+                    <a href="https://github.com/Alvaro-Antonio" target="_blank" rel="noopener noreferrer">
+                        <img src="statics/img/icons/logotipo-do-github.png" alt="GitHub">
+                        <span>/Alvaro-Antonio</span>
+                    </a>
+                </div>
+                <div class="social-item">
+                    <a href="https://linkedin.com/in/alvarords" target="_blank" rel="noopener noreferrer">
+                        <img src="statics/img/icons/linkedin.png" alt="LinkedIn">
+                        <span>alvaro_rds</span>
+                    </a>
+                </div>
+                <div class="social-item">
+                    <a href="https://wa.me/+55819913122123" target="_blank" rel="noopener noreferrer">
+                        <img src="statics/img/icons/whatsapp.png" alt="WhatsApp">
+                        <span>(81) 99131-2139</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Fim Contatos -->
     </div>
 
+    <!-- Modal de Detalhes dos Projetos -->
+    <div class="project-modal-backdrop" id="projectModalBackdrop" aria-hidden="true">
+        <div class="project-modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Fechar modal">&times;</button>
+            <div class="modal-body">
+                <img src="" alt="" id="modalImg" class="modal-project-img">
+                <h3 id="modalTitle" class="modal-project-title"></h3>
+                
+                <div class="modal-section">
+                    <h4>Tecnologias Utilizadas</h4>
+                    <div id="modalStack" class="tech-stack-container"></div>
+                </div>
+
+                <div class="modal-section">
+                    <h4>Descrição Detalhada</h4>
+                    <p id="modalDescription" class="modal-project-description"></p>
+                </div>
+
+                <div class="modal-actions" id="modalActions"></div>
+            </div>
+        </div>
+    </div>
 
     <footer class="footer">
         Copyright &copy; 2026 Álvaro Antônio. Todos os direitos reservados.
@@ -287,19 +341,17 @@
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('aparecer');
-                    observer.unobserve(entry.target); // aparece só uma vez
+                    observer.unobserve(entry.target);
                 }
             });
         }, {
-            threshold: 0.4 // aparece só quando está visivelmente no meio da tela
+            threshold: 0.15
         });
 
-        document.querySelectorAll('.surgir-esquerda, .surgir-direita').forEach(el => {
+        document.querySelectorAll('.surgir-esquerda, .surgir-direita, .evento').forEach(el => {
             observer.observe(el);
         });
     </script>
-
-
 </body>
 
 </html>

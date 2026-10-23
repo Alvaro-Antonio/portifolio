@@ -43,6 +43,16 @@ const projectDetails = {
             { text: "Visitar Website", url: "http://168.138.134.209/", class: "btn-site" }
         ]
     },
+    simulados: {
+        title: "Sistema de Simulados",
+        img: "statics/img/simulados.png",
+        description: "Aplicação completa (Web Full-Stack e Aplicativo Mobile Flutter) para criação, organização em pastas, acompanhamento estatístico e resolução de simulados para concursos, vestibulares e certificações profissionais (incluindo simulado preparatório para OutSystems O11).\n\nO ecossistema é composto por uma aplicação Web moderna em Next.js (App Router, Server Actions) com TypeScript, Tailwind CSS v4, Prisma ORM e PostgreSQL 17 em Docker, integrada a um aplicativo Mobile nativo em Flutter 3.44+ com persistência SQLite (sqflite) e arquitetura em camadas.\n\nPossui gerador e importador inteligente de questões integrado a LLMs (ChatGPT, Gemini e Claude) com prompts especializados, sanitização robusta contra falhas de escape de IA e processamento assíncrono em segundo plano.",
+        stack: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma ORM", "PostgreSQL", "Flutter", "SQLite", "Docker", "Google Antigravity"],
+        links: [
+            { text: "Baixar APK (Android)", url: "https://github.com/Alvaro-Antonio/simulados/releases/download/v1.0.0/simulados-app-v1.0.0.apk", class: "btn-apk" },
+            { text: "Ver Repositório", url: "https://github.com/Alvaro-Antonio/simulados", class: "btn-github", icon: "statics/img/icons/logotipo-do-github.png" }
+        ]
+    },
     newsbot: {
         title: "NewsBot (BotNoticias)",
         img: "statics/img/newsbot/tela-grande.jpg",
@@ -125,6 +135,15 @@ document.addEventListener("DOMContentLoaded", () => {
             if (link.class.includes("btn-github")) {
                 return `<a href="${link.url}" target="_blank" rel="noopener noreferrer" class="btn ${link.class} btn-sm">
                     <img src="${link.icon}" alt="GitHub">
+                    ${link.text}
+                </a>`;
+            } else if (link.class.includes("btn-apk")) {
+                return `<a href="${link.url}" target="_blank" rel="noopener noreferrer" class="btn ${link.class} btn-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
                     ${link.text}
                 </a>`;
             } else {
